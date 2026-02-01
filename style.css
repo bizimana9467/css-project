@@ -1,0 +1,49 @@
+ul{
+	background: black;
+	height: 45px;
+	border-radius: 10px;
+	list-style: none;
+ border-bottom: 10px solid orange;
+
+
+}
+
+
+a{
+	color: white;
+	text-decoration: none;
+}
+li:hover{
+	background: pink;
+	border-radius: 10px;
+	height: 100%;
+
+
+}
+li{
+	float: left;
+	margin-left:12px;
+	margin-top: 0px;
+  font-size: 25px;
+  padding: 8px;
+
+}
+.ni{
+  float: right;
+  background-color: darkred;
+  border-radius: 7px;
+}
+#mi{
+  margin-left: -37px;
+  background-color:blue;
+  border-radius: 7px;
+}
+.niw{
+  float: right;
+}
+
+
+
+body{
+  background-color: whitesmoke;
+}
